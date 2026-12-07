@@ -63,9 +63,9 @@ const breadcrumb = {
 const graph: Record<string, unknown>[] = [
   {
     "@type": "Organization",
-    "@id": `${origin}/#organization`,
+    "@id": "https://www.theshriks.space/#organization",
     name: "THE SHRIKS",
-    url: "https://github.com/THE-SHRIKS",
+    url: "https://www.theshriks.space/",
     sameAs: ["https://github.com/THE-SHRIKS"],
   },
   {
@@ -75,7 +75,7 @@ const graph: Record<string, unknown>[] = [
     name: SITE_NAME,
     description: SITE_DESCRIPTION,
     inLanguage: "en",
-    publisher: { "@id": `${origin}/#organization` },
+    publisher: { "@id": "https://www.theshriks.space/#organization" },
   },
   {
     "@type": type === "article" ? "TechArticle" : "WebPage",
@@ -86,8 +86,8 @@ const graph: Record<string, unknown>[] = [
     description,
     inLanguage: "en",
     isPartOf: { "@id": `${origin}/#website` },
-    author: { "@id": `${origin}/#organization` },
-    publisher: { "@id": `${origin}/#organization` },
+    author: { "@id": "https://www.theshriks.space/#organization" },
+    publisher: { "@id": "https://www.theshriks.space/#organization" },
     image: socialImage,
   },
 ];
@@ -99,7 +99,7 @@ if (isHome) {
     codeRepository: "https://github.com/THE-SHRIKS/WallStreet",
     programmingLanguage: ["TypeScript", "JavaScript", "Python", "Solidity"],
     description: SITE_DESCRIPTION,
-    author: { "@id": `${origin}/#organization` },
+    author: { "@id": "https://www.theshriks.space/#organization" },
   });
 } else {
   graph.push(breadcrumb);
